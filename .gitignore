@@ -1,0 +1,29 @@
+# Build outputs
+**/bin/
+**/obj/
+Release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# Python / tooling cache
+**/__pycache__/
+*.py[cod]
+
+# Raw video / sprite generation sources (large media not needed for runtime)
+Assets/Videos/
+Assets/Videos_Red/
+Assets/Videos_Swaps/
+Assets/Horizontal Sprites/
+VideoRefs/
+*.mp4
+*.log
+*.tmp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
