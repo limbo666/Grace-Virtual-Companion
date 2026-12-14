@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Companion.Core\Companion.Core.csproj" />
+    <ProjectReference Include="..\Companion.Platform.Win32\Companion.Platform.Win32.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Grace Virtual Companion</AssemblyName>
+    <Product>Grace Virtual Companion</Product>
+    <AssemblyTitle>Grace Virtual Companion</AssemblyTitle>
+    <Description>Grace Virtual Companion - Windows desktop companion</Description>
+    <ApplicationIcon>..\..\Assets\app.ico</ApplicationIcon>
+    <Version>1.0.0.2</Version>
+    <AssemblyVersion>1.0.0.2</AssemblyVersion>
+    <FileVersion>1.0.0.2</FileVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\Assets\app.ico" Link="Assets\app.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\Assets\about_grace.png" Link="Assets\about_grace.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

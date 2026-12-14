@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Companion.App/Companion.App.csproj" />
+    <Project Path="src/Companion.AssetPipeline/Companion.AssetPipeline.csproj" />
+    <Project Path="src/Companion.Core/Companion.Core.csproj" />
+    <Project Path="src/Companion.Platform.Win32/Companion.Platform.Win32.csproj" />
+  </Folder>
+</Solution>
