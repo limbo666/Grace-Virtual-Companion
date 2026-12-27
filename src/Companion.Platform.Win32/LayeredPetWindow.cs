@@ -33,6 +33,7 @@ public sealed class LayeredPetWindow : Form
     private DateTime _lastDragUtc;
     private double _velX;
     private double _velY;
+    private int _topMostCounter;
 
     public event Action? SingleClicked;
     public event Action? DoubleClicked;
@@ -155,6 +156,17 @@ public sealed class LayeredPetWindow : Form
         {
             Win32Native.ReleaseDC(IntPtr.Zero, screenDc);
         }
+
+        // Periodically re-assert HWND_TOPMOST so taskbar/window activations never push Grace behind them
+        if (++_topMostCounter >= 30)
+        {
+            _topMostCounter = 0;
+            Win32Native.SetWindowPos(
+                Handle,
+                Win32Native.HWND_TOPMOST,
+                0, 0, 0, 0,
+                Win32Native.SWP_NOMOVE | Win32Native.SWP_NOSIZE | Win32Native.SWP_NOACTIVATE);
+        }
     }
 
     private static void DrawCenteredFrame(SKCanvas canvas, FrameDrawInfo frame, int canvasW, int canvasH, float alpha)
@@ -239,6 +251,17 @@ public sealed class LayeredPetWindow : Form
         finally
         {
             Win32Native.ReleaseDC(IntPtr.Zero, screenDc);
+        }
+
+        // Periodically re-assert HWND_TOPMOST so taskbar/window activations never push Grace behind them
+        if (++_topMostCounter >= 30)
+        {
+            _topMostCounter = 0;
+            Win32Native.SetWindowPos(
+                Handle,
+                Win32Native.HWND_TOPMOST,
+                0, 0, 0, 0,
+                Win32Native.SWP_NOMOVE | Win32Native.SWP_NOSIZE | Win32Native.SWP_NOACTIVATE);
         }
     }
 

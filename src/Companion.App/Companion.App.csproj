@@ -17,9 +17,9 @@
     <AssemblyTitle>Grace Virtual Companion</AssemblyTitle>
     <Description>Grace Virtual Companion - Windows desktop companion</Description>
     <ApplicationIcon>..\..\Assets\app.ico</ApplicationIcon>
-    <Version>1.0.0.2</Version>
-    <AssemblyVersion>1.0.0.2</AssemblyVersion>
-    <FileVersion>1.0.0.2</FileVersion>
+    <Version>1.0.0.3</Version>
+    <AssemblyVersion>1.0.0.3</AssemblyVersion>
+    <FileVersion>1.0.0.3</FileVersion>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
 

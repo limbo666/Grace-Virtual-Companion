@@ -137,6 +137,8 @@ public sealed class CompanionController : IDisposable
 
     public void SetOutfit(string outfit) => _engine.RequestOutfitSwap(outfit);
     public void TriggerAction(string animationId) => _engine.ForceAction(animationId);
+    public void PlayAuditIsolated(string animationId) => _engine.PlayAuditIsolated(animationId);
+    public void PlayAuditSequence(IReadOnlyList<string> animationIds) => _engine.PlayAuditSequence(animationIds);
 
     private void OnDragStarted()
     {
@@ -301,9 +303,10 @@ public sealed class CompanionController : IDisposable
         if (strip is null || !anim.MetricsByHeight.TryGetValue(_sprites.HeightPreset, out var metrics))
             return;
 
+        int safeFrame = Math.Clamp(_engine.CurrentFrame, 0, metrics.FrameCount - 1);
+        int curLedgeY = ComputeLedgeOffsetY(anim, safeFrame, _sprites.HeightPreset);
         int curOffsetX = metrics.AnchorOffsetX ?? (-metrics.FrameWidth / 2);
         int curOffsetY = metrics.AnchorOffsetY ?? (anim.Anchor == AnchorMode.LedgeTop ? 0 : Math.Clamp(metrics.BaselineOffsetFromBottom, 0, 12));
-        int safeFrame = Math.Clamp(_engine.CurrentFrame, 0, metrics.FrameCount - 1);
         float curScale = ComputeSleepScaleCompensation(anim, safeFrame);
 
         var currentDraw = new FrameDrawInfo(
@@ -317,9 +320,7 @@ public sealed class CompanionController : IDisposable
             curScale);
 
         int footScreenX = (int)Math.Round(_footX);
-        int footScreenY = anim.Anchor == AnchorMode.LedgeTop
-            ? (int)Math.Round(_footY + metrics.FrameHeight * 0.38)
-            : (int)Math.Round(_footY);
+        int footScreenY = (int)Math.Round(_footY) + curLedgeY;
 
         FrameDrawInfo? prevDraw = null;
         float blendT = 1.0f;
@@ -328,11 +329,14 @@ public sealed class CompanionController : IDisposable
             var prevStrip = _sprites.GetStrip(_prevAnim);
             if (prevStrip is not null && _prevAnim.MetricsByHeight.TryGetValue(_sprites.HeightPreset, out var prevMetrics))
             {
+                int safePrevFrame = Math.Clamp(_prevFrame, 0, prevMetrics.FrameCount - 1);
+                int prevLedgeY = ComputeLedgeOffsetY(_prevAnim, safePrevFrame, _sprites.HeightPreset);
                 int prevOffsetX = prevMetrics.AnchorOffsetX ?? (-prevMetrics.FrameWidth / 2);
-                int prevOffsetY = prevMetrics.AnchorOffsetY ?? (_prevAnim.Anchor == AnchorMode.LedgeTop ? 0 : Math.Clamp(prevMetrics.BaselineOffsetFromBottom, 0, 12));
+                int prevOffsetY = (prevMetrics.AnchorOffsetY ?? (_prevAnim.Anchor == AnchorMode.LedgeTop ? 0 : Math.Clamp(prevMetrics.BaselineOffsetFromBottom, 0, 12)))
+                    + (prevLedgeY - curLedgeY);
                 prevDraw = new FrameDrawInfo(
                     prevStrip,
-                    Math.Clamp(_prevFrame, 0, prevMetrics.FrameCount - 1),
+                    safePrevFrame,
                     prevMetrics.FrameWidth,
                     prevMetrics.FrameHeight,
                     _prevFlip,
@@ -361,6 +365,24 @@ public sealed class CompanionController : IDisposable
             "black_state_wake_up" => sleepTargetScale - (sleepTargetScale - 1.0f) * t,
             _ => 1.0f
         };
+    }
+
+    private static int ComputeLedgeOffsetY(AnimationDefinition anim, int frameIndex, int heightPreset)
+    {
+        double ledgeDrop = heightPreset * 0.346;
+        if (anim.Anchor == AnchorMode.LedgeTop)
+            return (int)Math.Round(ledgeDrop);
+
+        int denom = Math.Max(1, anim.FrameCount - 1);
+        double t = Math.Clamp(frameIndex / (double)denom, 0.0, 1.0);
+        double smooth = t * t * (3.0 - 2.0 * t);
+
+        if (anim.Id.Contains("squat_to_ledge"))
+            return (int)Math.Round(ledgeDrop * smooth);
+        if (anim.Id.Contains("ledge_to_stand") || anim.Id.Contains("ledge_to_freefall"))
+            return (int)Math.Round(ledgeDrop * (1.0 - smooth));
+
+        return 0;
     }
 
     private void EmitVfxForAnimation(AnimationDefinition anim)

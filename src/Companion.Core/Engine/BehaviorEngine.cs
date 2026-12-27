@@ -53,7 +53,7 @@ public sealed class BehaviorEngine
         var candidate = string.IsNullOrWhiteSpace(initialOutfit)
             ? manifest.DefaultOutfit
             : initialOutfit.ToLowerInvariant();
-        CurrentOutfit = manifest.Animations.Any(a => string.Equals(a.Outfit, candidate, StringComparison.OrdinalIgnoreCase))
+        CurrentOutfit = GetAvailableOutfits().Contains(candidate, StringComparer.OrdinalIgnoreCase)
             ? candidate
             : manifest.DefaultOutfit;
 
@@ -307,9 +307,10 @@ public sealed class BehaviorEngine
 
     public void CtrlClickOutfitSwitch()
     {
-        string targetOutfit = string.Equals(CurrentOutfit, "black", StringComparison.OrdinalIgnoreCase) ? "red" : "black";
-        if (!_manifest.Animations.Any(a => string.Equals(a.Outfit, targetOutfit, StringComparison.OrdinalIgnoreCase)))
-            return;
+        var outfits = GetAvailableOutfits();
+        if (outfits.Count <= 1) return;
+        int curIdx = outfits.FindIndex(o => string.Equals(o, CurrentOutfit, StringComparison.OrdinalIgnoreCase));
+        string targetOutfit = outfits[(curIdx + 1) % outfits.Count];
 
         _tempReturnOutfit = null;
         _tempSwapRoutinesLeft = 0;
@@ -341,9 +342,20 @@ public sealed class BehaviorEngine
             EnterRestPeriod(onSurface: true, canLedgeSit: false);
     }
 
+    private List<string> GetAvailableOutfits()
+    {
+        return _manifest.Animations
+            .Select(a => a.Outfit?.ToLowerInvariant())
+            .Where(o => !string.IsNullOrWhiteSpace(o) && o != "shared" && o != "white")
+            .Distinct()
+            .OrderBy(o => o switch { "black" => 0, "red" => 1, "nun" => 2, _ => 3 })
+            .ThenBy(o => o)
+            .ToList()!;
+    }
+
     private List<string> GetSwapClips(string fromOutfit, string toOutfit)
     {
-        return new[] { "snap", "jump", "spin" }
+        return new[] { "snap", "jump", "spin", "hop" }
             .Select(style => $"swap_{fromOutfit}_to_{toOutfit}_{style}")
             .Where(_manifest.AnimationMap.ContainsKey)
             .ToList();
@@ -357,7 +369,7 @@ public sealed class BehaviorEngine
         _queuedAnimations.Clear();
         _restRemainingSec = 0;
         _flipAfterCurrentAnimation = false;
-        if (anim.Outfit is "black" or "red" or "white")
+        if (anim.Outfit is "black" or "red" or "nun" or "white")
             CurrentOutfit = anim.Outfit;
 
         // Gracefully exit sleeping/sitting/walking before jumping to a requested action!
@@ -376,6 +388,12 @@ public sealed class BehaviorEngine
             if (HasAnim("trans_stand_to_hip")) _queuedAnimations.Enqueue(BuildId("trans_stand_to_hip"));
             _queuedAnimations.Enqueue(BuildId("sit_floor_down"));
             _queuedAnimations.Enqueue(BuildId("trans_sit_to_lean"));
+        }
+        else if (anim.Id.Contains("idle_pray_kneel") && HasAnim("sit_floor_down") && HasAnim("trans_sit_to_pray_kneel"))
+        {
+            if (HasAnim("trans_stand_to_hip")) _queuedAnimations.Enqueue(BuildId("trans_stand_to_hip"));
+            _queuedAnimations.Enqueue(BuildId("sit_floor_down"));
+            _queuedAnimations.Enqueue(BuildId("trans_sit_to_pray_kneel"));
         }
         else if ((anim.Id.Contains("trans_sit_to_kneel") || anim.Id.Contains("trans_sit_to_recline_side")
                || anim.Id.Contains("yoga_sit_side_stretch") || anim.Id.Contains("yoga_sit_shoulder_twist")) && HasAnim("sit_floor_down"))
@@ -411,6 +429,18 @@ public sealed class BehaviorEngine
             _queuedAnimations.Enqueue(BuildId("trans_bend_tease_to_stand"));
         else if (anim.Id.Contains("bend_wink") && HasAnim("trans_bend_wink_to_stand"))
             _queuedAnimations.Enqueue(BuildId("trans_bend_wink_to_stand"));
+        else if (anim.Id.Contains("lift_skirt") && HasAnim("trans_lift_skirt_to_stand"))
+            _queuedAnimations.Enqueue(BuildId("trans_lift_skirt_to_stand"));
+        else if (anim.Id.Contains("look_back") && HasAnim("trans_look_back_to_stand"))
+            _queuedAnimations.Enqueue(BuildId("trans_look_back_to_stand"));
+        else if (anim.Id.Contains("adjust_stocking") && HasAnim("trans_adjust_stocking_to_stand"))
+            _queuedAnimations.Enqueue(BuildId("trans_adjust_stocking_to_stand"));
+        else if (anim.Id.Contains("lollipop") && HasAnim("trans_lollipop_to_stand"))
+            _queuedAnimations.Enqueue(BuildId("trans_lollipop_to_stand"));
+        else if (anim.Id.Contains("read_book") && HasAnim("trans_read_book_to_stand"))
+            _queuedAnimations.Enqueue(BuildId("trans_read_book_to_stand"));
+        else if (anim.Id.Contains("happy_arms") && HasAnim("trans_happy_arms_to_stand"))
+            _queuedAnimations.Enqueue(BuildId("trans_happy_arms_to_stand"));
         else if (anim.Id.Contains("lean_wall") && HasAnim("trans_lean_wall_to_stand"))
         {
             if (HasAnim("idle_lean_wall_breathe")) _queuedAnimations.Enqueue(BuildId("idle_lean_wall_breathe"));
@@ -435,6 +465,11 @@ public sealed class BehaviorEngine
         {
             _queuedAnimations.Enqueue(BuildId("trans_squat_to_stand"));
         }
+        else if (anim.Id.Contains("idle_pray_kneel") && HasAnim("trans_pray_kneel_to_sit"))
+        {
+            _queuedAnimations.Enqueue(BuildId("trans_pray_kneel_to_sit"));
+            EnqueueFloorStandup();
+        }
         else if (anim.Id.Contains("kneel") && HasAnim("trans_kneel_to_sit"))
         {
             if (anim.Id.Contains("trans_sit_to_kneel") && HasAnim("idle_kneel_hair_play"))
@@ -455,6 +490,54 @@ public sealed class BehaviorEngine
         else if ((anim.Id.Contains("hip_turn_tease") || anim.Id.Contains("playful_hip_tap")) && HasAnim("trans_hip_to_stand"))
         {
             _queuedAnimations.Enqueue(BuildId("trans_hip_to_stand"));
+        }
+    }
+
+    /// <summary>
+    /// Plays a single animation immediately without entry/exit framing (used by the Dev Audit Studio).
+    /// </summary>
+    public void PlayAuditIsolated(string animationId)
+    {
+        if (!_manifest.AnimationMap.TryGetValue(animationId, out var anim))
+            return;
+
+        _queuedAnimations.Clear();
+        _restRemainingSec = 0;
+        _flipAfterCurrentAnimation = false;
+        if (anim.Outfit is "black" or "red" or "nun" or "white")
+            CurrentOutfit = anim.Outfit;
+
+        PlayExact(anim.Id, InferActivity(anim), anim.IsLooping ? 2 : 0);
+    }
+
+    /// <summary>
+    /// Plays an explicit Entry -> Target -> Exit animation sequence (used by the Dev Audit Studio).
+    /// </summary>
+    public void PlayAuditSequence(IReadOnlyList<string> animationIds)
+    {
+        if (animationIds.Count == 0)
+            return;
+
+        _queuedAnimations.Clear();
+        _restRemainingSec = 0;
+        _flipAfterCurrentAnimation = false;
+
+        bool started = false;
+        foreach (var id in animationIds)
+        {
+            if (!_manifest.AnimationMap.TryGetValue(id, out var anim))
+                continue;
+            if (!started)
+            {
+                if (anim.Outfit is "black" or "red" or "nun" or "white")
+                    CurrentOutfit = anim.Outfit;
+                PlayExact(anim.Id, InferActivity(anim), anim.IsLooping ? 2 : 0);
+                started = true;
+            }
+            else
+            {
+                _queuedAnimations.Enqueue(anim.Id);
+            }
         }
     }
 
@@ -682,10 +765,13 @@ public sealed class BehaviorEngine
         if (_tempReturnOutfit is null && roll >= 97)
         {
             string cur = CurrentOutfit.ToLowerInvariant();
-            string alt = cur == "black" ? "red" : "black";
-            var swapClips = GetSwapClips(cur, alt);
-            if (swapClips.Count > 0 && _manifest.Animations.Any(a => string.Equals(a.Outfit, alt, StringComparison.OrdinalIgnoreCase)))
+            var altCandidates = GetAvailableOutfits()
+                .Where(o => o != cur && GetSwapClips(cur, o).Count > 0)
+                .ToList();
+            if (altCandidates.Count > 0)
             {
+                string alt = altCandidates[_rng.Next(altCandidates.Count)];
+                var swapClips = GetSwapClips(cur, alt);
                 _tempReturnOutfit = CurrentOutfit;
                 _tempSwapRoutinesLeft = _rng.Next(1, 3);
                 CurrentOutfit = alt;
@@ -793,7 +879,7 @@ public sealed class BehaviorEngine
                 "emote_playful_twerk_wink", "emote_adjust_shorts_hip",
                 "emote_adjust_garter_hip", "emote_squat_hip_sway",
                 "idle_hip_sway", "emote_hip_turn_tease_360",
-                "emote_hip_adjust_belt", "emote_playful_hip_tap"
+                "emote_hip_adjust_belt", "emote_playful_hip_tap", "idle_hip_adjust_veil"
             }.Select(BuildId).Where(_manifest.AnimationMap.ContainsKey).ToList();
 
             if (hipMoves.Count > 0)
@@ -809,7 +895,7 @@ public sealed class BehaviorEngine
             {
                 "idle_shy_cover_mouth", "idle_crossed_play_necklace",
                 "idle_crossed_adjust_top", "idle_crossed_leg_bounce", "idle_crossed_look_back",
-                "idle_crossed_arms_shift"
+                "idle_crossed_arms_shift", "idle_crossed_play_rosary"
             }.Select(BuildId).Where(_manifest.AnimationMap.ContainsKey).ToList();
             if (crossedMoves.Count > 0 && _rng.Next(100) < 85)
             {
@@ -827,11 +913,38 @@ public sealed class BehaviorEngine
             return;
         }
 
-        // 6% Side Wall Lean, Hang Ledge, or Standing Squat Yoga chain (sealed entry + exit)
+        // 6% Side Wall Lean, Hang Ledge, Lift Skirt Tease, or Standing Squat Yoga chain (sealed entry + exit)
         if (roll is >= 66 and < 72)
         {
+            var twoStepStandChains = new (string Enter, string Exit, CompanionActivity Act)[]
+            {
+                ("trans_stand_to_lift_skirt", "trans_lift_skirt_to_stand", CompanionActivity.Emote),
+                ("trans_stand_to_look_back", "trans_look_back_to_stand", CompanionActivity.Emote),
+                ("trans_stand_to_adjust_stocking", "trans_adjust_stocking_to_stand", CompanionActivity.Emote),
+                ("trans_stand_to_lollipop", "trans_lollipop_to_stand", CompanionActivity.Emote),
+                ("trans_stand_to_read_book", "trans_read_book_to_stand", CompanionActivity.Idle),
+                ("trans_stand_to_happy_arms", "trans_happy_arms_to_stand", CompanionActivity.Emote),
+            };
+            var availChains = twoStepStandChains
+                .Where(c => HasAnim(c.Enter) && HasAnim(c.Exit))
+                .ToList();
+            if (availChains.Count > 0 && _rng.Next(100) < 60)
+            {
+                var picked = availChains[_rng.Next(availChains.Count)];
+                PlayExact(BuildId(picked.Enter), picked.Act);
+                _queuedAnimations.Enqueue(BuildId(picked.Exit));
+                return;
+            }
             if (HasAnim("trans_stand_to_squat") && HasAnim("trans_squat_to_stand"))
             {
+                if (HasAnim("trans_squat_to_wide") && HasAnim("trans_wide_to_squat") && _rng.Next(100) < 30)
+                {
+                    PlayExact(BuildId("trans_stand_to_squat"), CompanionActivity.Idle);
+                    _queuedAnimations.Enqueue(BuildId("trans_squat_to_wide"));
+                    _queuedAnimations.Enqueue(BuildId("trans_wide_to_squat"));
+                    _queuedAnimations.Enqueue(BuildId("trans_squat_to_stand"));
+                    return;
+                }
                 var squatYoga = new[] { "yoga_squat_side_reach", "yoga_squat_pulse_breath" }
                     .Select(BuildId).Where(_manifest.AnimationMap.ContainsKey).ToList();
                 if (squatYoga.Count > 0 && _rng.Next(100) < 40)
@@ -878,6 +991,12 @@ public sealed class BehaviorEngine
                 _queuedAnimations.Enqueue(BuildId("trans_bend_tease_to_stand"));
                 return;
             }
+            if (HasAnim("trans_stand_to_bend_tease") && HasAnim("trans_bend_tease_to_stand"))
+            {
+                PlayExact(BuildId("trans_stand_to_bend_tease"), CompanionActivity.Emote);
+                _queuedAnimations.Enqueue(BuildId("trans_bend_tease_to_stand"));
+                return;
+            }
         }
 
         // 8% Full Smartphone chain: Stand -> Pull Phone -> (Scroll / Selfie) -> Put Phone Away -> Stand
@@ -903,6 +1022,17 @@ public sealed class BehaviorEngine
                      && !a.Id.Contains("_trans_")
                      && !a.Id.Contains("squat_to_")
                      && !a.Id.Contains("bend_tease_loop")
+                     && !a.Id.Contains("stand_to_bend_tease")
+                     && !a.Id.Contains("bend_tease_to_stand")
+                     && !a.Id.Contains("adjust_stocking")
+                     && !a.Id.Contains("lollipop")
+                     && !a.Id.Contains("read_book")
+                     && !a.Id.Contains("happy_arms")
+                     && !a.Id.Contains("wide_to_squat")
+                     && !a.Id.Contains("crossed_play_rosary")
+                     && !a.Id.Contains("hip_adjust_veil")
+                     && !a.Id.Contains("pray_kneel")
+                     && !a.Id.Contains("cross_legged")
                      && !a.Id.Contains("phone_scroll")
                      && !a.Id.Contains("phone_selfie")
                      && !a.Id.Contains("sit_ledge")
@@ -929,7 +1059,10 @@ public sealed class BehaviorEngine
                      && !a.Id.Contains("hip_sway")
                      && !a.Id.Contains("hip_turn_tease")
                      && !a.Id.Contains("hip_adjust_belt")
-                     && !a.Id.Contains("playful_hip_tap"))
+                     && !a.Id.Contains("playful_hip_tap")
+                     && !a.Id.Contains("lift_skirt")
+                     && !a.Id.Contains("stand_to_look_back")
+                     && !a.Id.Contains("look_back_to_stand"))
             .ToList();
 
         var anchored = allOutfit.Where(IsAnchored).ToList();
@@ -1034,6 +1167,23 @@ public sealed class BehaviorEngine
                 _queuedAnimations.Enqueue(BuildId("trans_recline_side_to_sit"));
             });
         }
+        if (HasAnim("trans_sit_to_pray_kneel") && HasAnim("idle_pray_kneel") && HasAnim("trans_pray_kneel_to_sit"))
+        {
+            branches.Add(() =>
+            {
+                _queuedAnimations.Enqueue(BuildId("trans_sit_to_pray_kneel"));
+                _queuedAnimations.Enqueue(BuildId("idle_pray_kneel"));
+                _queuedAnimations.Enqueue(BuildId("trans_pray_kneel_to_sit"));
+            });
+        }
+        if (HasAnim("trans_sit_to_cross_legged") && HasAnim("trans_cross_legged_to_sit"))
+        {
+            branches.Add(() =>
+            {
+                _queuedAnimations.Enqueue(BuildId("trans_sit_to_cross_legged"));
+                _queuedAnimations.Enqueue(BuildId("trans_cross_legged_to_sit"));
+            });
+        }
 
         if (branches.Count > 0)
             branches[_rng.Next(branches.Count)]();
@@ -1099,9 +1249,33 @@ public sealed class BehaviorEngine
         {
             _queuedAnimations.Enqueue(BuildId("trans_bend_tease_to_stand"));
         }
+        else if (curId.Contains("happy_arms") && !curId.Contains("happy_arms_to_stand") && HasAnim("trans_happy_arms_to_stand"))
+        {
+            _queuedAnimations.Enqueue(BuildId("trans_happy_arms_to_stand"));
+        }
         else if (curId.Contains("bend_wink") && !curId.Contains("bend_wink_to_stand") && HasAnim("trans_bend_wink_to_stand"))
         {
             _queuedAnimations.Enqueue(BuildId("trans_bend_wink_to_stand"));
+        }
+        else if (curId.Contains("lift_skirt") && !curId.Contains("lift_skirt_to_stand") && HasAnim("trans_lift_skirt_to_stand"))
+        {
+            _queuedAnimations.Enqueue(BuildId("trans_lift_skirt_to_stand"));
+        }
+        else if (curId.Contains("look_back") && !curId.Contains("look_back_to_stand") && HasAnim("trans_look_back_to_stand"))
+        {
+            _queuedAnimations.Enqueue(BuildId("trans_look_back_to_stand"));
+        }
+        else if (curId.Contains("adjust_stocking") && !curId.Contains("adjust_stocking_to_stand") && HasAnim("trans_adjust_stocking_to_stand"))
+        {
+            _queuedAnimations.Enqueue(BuildId("trans_adjust_stocking_to_stand"));
+        }
+        else if (curId.Contains("lollipop") && !curId.Contains("lollipop_to_stand") && HasAnim("trans_lollipop_to_stand"))
+        {
+            _queuedAnimations.Enqueue(BuildId("trans_lollipop_to_stand"));
+        }
+        else if (curId.Contains("read_book") && !curId.Contains("read_book_to_stand") && HasAnim("trans_read_book_to_stand"))
+        {
+            _queuedAnimations.Enqueue(BuildId("trans_read_book_to_stand"));
         }
         else if (curId.Contains("phone") && !curId.Contains("phone_to_stand") && HasAnim("trans_phone_to_stand"))
         {

@@ -54,42 +54,6 @@
       }
     },
     {
-      "Id": "black_emote_adjust_shorts",
-      "DisplayName": "Emote Adjust Shorts",
-      "Outfit": "black",
-      "Category": "Emote",
-      "FileName": "black_emote_adjust_shorts.png",
-      "FrameCount": 16,
-      "LoopStartFrame": 0,
-      "LoopEndFrame": 15,
-      "Fps": 9,
-      "IsLooping": false,
-      "AllowMirror": false,
-      "MoveSpeedX": 0,
-      "Anchor": "BottomCenter",
-      "Weight": 6,
-      "MetricsByHeight": {
-        "200": {
-          "FrameWidth": 79,
-          "FrameHeight": 189,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 2
-        },
-        "280": {
-          "FrameWidth": 111,
-          "FrameHeight": 265,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 3
-        },
-        "380": {
-          "FrameWidth": 150,
-          "FrameHeight": 359,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 4
-        }
-      }
-    },
-    {
       "Id": "black_emote_bend_tease",
       "DisplayName": "Bend Tease",
       "Outfit": "black",
@@ -182,7 +146,7 @@
       "FrameCount": 81,
       "LoopStartFrame": 0,
       "LoopEndFrame": 80,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
@@ -444,42 +408,6 @@
       }
     },
     {
-      "Id": "black_idle_hip_shift",
-      "DisplayName": "Idle Hip Shift",
-      "Outfit": "black",
-      "Category": "Idle",
-      "FileName": "black_idle_hip_shift.png",
-      "FrameCount": 16,
-      "LoopStartFrame": 0,
-      "LoopEndFrame": 15,
-      "Fps": 8.5,
-      "IsLooping": false,
-      "AllowMirror": false,
-      "MoveSpeedX": 0,
-      "Anchor": "BottomCenter",
-      "Weight": 15,
-      "MetricsByHeight": {
-        "200": {
-          "FrameWidth": 88,
-          "FrameHeight": 191,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 1
-        },
-        "280": {
-          "FrameWidth": 122,
-          "FrameHeight": 267,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 1
-        },
-        "380": {
-          "FrameWidth": 166,
-          "FrameHeight": 363,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 2
-        }
-      }
-    },
-    {
       "Id": "black_idle_hip_sway_laugh",
       "DisplayName": "Idle Hip Sway Laugh",
       "Outfit": "black",
@@ -512,42 +440,6 @@
           "FrameHeight": 349,
           "FrameCount": 16,
           "BaselineOffsetFromBottom": 9
-        }
-      }
-    },
-    {
-      "Id": "black_idle_peek_lean",
-      "DisplayName": "Idle Peek Lean",
-      "Outfit": "black",
-      "Category": "Idle",
-      "FileName": "black_idle_peek_lean.png",
-      "FrameCount": 16,
-      "LoopStartFrame": 0,
-      "LoopEndFrame": 15,
-      "Fps": 8.5,
-      "IsLooping": false,
-      "AllowMirror": false,
-      "MoveSpeedX": 0,
-      "Anchor": "BottomCenter",
-      "Weight": 10,
-      "MetricsByHeight": {
-        "200": {
-          "FrameWidth": 90,
-          "FrameHeight": 196,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 0
-        },
-        "280": {
-          "FrameWidth": 126,
-          "FrameHeight": 275,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 0
-        },
-        "380": {
-          "FrameWidth": 171,
-          "FrameHeight": 373,
-          "FrameCount": 16,
-          "BaselineOffsetFromBottom": 1
         }
       }
     },
@@ -998,7 +890,7 @@
       "FrameCount": 49,
       "LoopStartFrame": 0,
       "LoopEndFrame": 48,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
@@ -1212,7 +1104,7 @@
       "IsLooping": true,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -1421,7 +1313,7 @@
       "Fps": 16.0,
       "IsLooping": true,
       "AllowMirror": true,
-      "MoveSpeedX": 145.0,
+      "MoveSpeedX": 171.0,
       "Anchor": "BottomCenter",
       "Weight": 16,
       "MetricsByHeight": {
@@ -1463,7 +1355,7 @@
       "Fps": 16.0,
       "IsLooping": true,
       "AllowMirror": true,
-      "MoveSpeedX": 62.0,
+      "MoveSpeedX": 78.0,
       "Anchor": "BottomCenter",
       "Weight": 16,
       "MetricsByHeight": {
@@ -1946,7 +1838,7 @@
           "FrameHeight": 193,
           "FrameCount": 49,
           "BaselineOffsetFromBottom": 7,
-          "AnchorOffsetX": -54,
+          "AnchorOffsetX": -55,
           "AnchorOffsetY": 3
         },
         "280": {
@@ -1954,7 +1846,7 @@
           "FrameHeight": 270,
           "FrameCount": 49,
           "BaselineOffsetFromBottom": 10,
-          "AnchorOffsetX": -76,
+          "AnchorOffsetX": -78,
           "AnchorOffsetY": 4
         },
         "380": {
@@ -1962,7 +1854,7 @@
           "FrameHeight": 366,
           "FrameCount": 49,
           "BaselineOffsetFromBottom": 14,
-          "AnchorOffsetX": -103,
+          "AnchorOffsetX": -106,
           "AnchorOffsetY": 5
         }
       }
@@ -2018,7 +1910,7 @@
       "FrameCount": 65,
       "LoopStartFrame": 0,
       "LoopEndFrame": 64,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
@@ -2144,7 +2036,7 @@
       "FrameCount": 65,
       "LoopStartFrame": 0,
       "LoopEndFrame": 64,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
@@ -2186,7 +2078,7 @@
       "FrameCount": 49,
       "LoopStartFrame": 0,
       "LoopEndFrame": 48,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
@@ -2988,7 +2880,7 @@
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -3026,11 +2918,11 @@
       "FrameCount": 65,
       "LoopStartFrame": 0,
       "LoopEndFrame": 64,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -3072,7 +2964,7 @@
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -3194,11 +3086,11 @@
       "FrameCount": 65,
       "LoopStartFrame": 0,
       "LoopEndFrame": 64,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -3320,7 +3212,7 @@
       "FrameCount": 33,
       "LoopStartFrame": 0,
       "LoopEndFrame": 32,
-      "Fps": 16.0,
+      "Fps": 24.0,
       "IsLooping": false,
       "AllowMirror": true,
       "MoveSpeedX": 0.0,
@@ -3446,7 +3338,7 @@
       "FrameCount": 33,
       "LoopStartFrame": 0,
       "LoopEndFrame": 32,
-      "Fps": 16.0,
+      "Fps": 24.0,
       "IsLooping": false,
       "AllowMirror": true,
       "MoveSpeedX": 90.0,
@@ -3870,7 +3762,7 @@
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -3908,11 +3800,11 @@
       "FrameCount": 65,
       "LoopStartFrame": 0,
       "LoopEndFrame": 64,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -3954,7 +3846,7 @@
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -4160,7 +4052,7 @@
       "FrameCount": 49,
       "LoopStartFrame": 0,
       "LoopEndFrame": 48,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
@@ -4202,7 +4094,7 @@
       "FrameCount": 49,
       "LoopStartFrame": 0,
       "LoopEndFrame": 48,
-      "Fps": 16.0,
+      "Fps": 12.0,
       "IsLooping": false,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
@@ -4499,7 +4391,7 @@
       "Fps": 16.0,
       "IsLooping": false,
       "AllowMirror": true,
-      "MoveSpeedX": 0.0,
+      "MoveSpeedX": 100.0,
       "Anchor": "BottomCenter",
       "Weight": 16,
       "MetricsByHeight": {
@@ -5088,7 +4980,7 @@
       "IsLooping": true,
       "AllowMirror": false,
       "MoveSpeedX": 0.0,
-      "Anchor": "BottomCenter",
+      "Anchor": "LedgeTop",
       "Weight": 16,
       "MetricsByHeight": {
         "200": {
@@ -5969,7 +5861,7 @@
       "Fps": 16.0,
       "IsLooping": false,
       "AllowMirror": true,
-      "MoveSpeedX": 0.0,
+      "MoveSpeedX": 90.0,
       "Anchor": "BottomCenter",
       "Weight": 16,
       "MetricsByHeight": {
@@ -7592,6 +7484,3324 @@
           "BaselineOffsetFromBottom": 12,
           "AnchorOffsetX": -125,
           "AnchorOffsetY": 8
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_breathe_blink",
+      "DisplayName": "Idle Breathe Blink",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_idle_breathe_blink.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 59,
+          "FrameHeight": 185,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -29,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 82,
+          "FrameHeight": 259,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -41,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 112,
+          "FrameHeight": 351,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -56,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_hip",
+      "DisplayName": "Stand to Hip",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_trans_stand_to_hip.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 88,
+          "FrameHeight": 186,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -41,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 123,
+          "FrameHeight": 261,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -58,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 167,
+          "FrameHeight": 354,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -78,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_hip_to_crossed",
+      "DisplayName": "Hip to Crossed",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_trans_hip_to_crossed.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 81,
+          "FrameHeight": 192,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -39,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 113,
+          "FrameHeight": 269,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -55,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 153,
+          "FrameHeight": 365,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -75,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_crossed_to_stand",
+      "DisplayName": "Crossed to Stand",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_trans_crossed_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 66,
+          "FrameHeight": 193,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -30,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 93,
+          "FrameHeight": 271,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 126,
+          "FrameHeight": 368,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -58,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_hip_to_stand",
+      "DisplayName": "Hip to Stand",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_trans_hip_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 84,
+          "FrameHeight": 186,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -40,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 118,
+          "FrameHeight": 261,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -56,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 160,
+          "FrameHeight": 354,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -76,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_walk_v2",
+      "DisplayName": "Stand to Walk",
+      "Outfit": "nun",
+      "Category": "Move",
+      "FileName": "nun_trans_stand_to_walk_v2.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": true,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 77,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -38,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 108,
+          "FrameHeight": 262,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -54,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 146,
+          "FrameHeight": 356,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -73,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_move_walk",
+      "DisplayName": "Walk",
+      "Outfit": "nun",
+      "Category": "Move",
+      "FileName": "nun_move_walk.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": true,
+      "MoveSpeedX": 52.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 84,
+          "FrameHeight": 184,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -38,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 117,
+          "FrameHeight": 257,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -53,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 159,
+          "FrameHeight": 349,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -72,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_walk_to_stand",
+      "DisplayName": "Walk to Stand",
+      "Outfit": "nun",
+      "Category": "Move",
+      "FileName": "nun_trans_walk_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": true,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 87,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -38,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 122,
+          "FrameHeight": 262,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -53,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 165,
+          "FrameHeight": 356,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -72,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_walk_to_run",
+      "DisplayName": "Walk to Run",
+      "Outfit": "nun",
+      "Category": "Move",
+      "FileName": "nun_trans_walk_to_run.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": true,
+      "MoveSpeedX": 82.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 93,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -45,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 131,
+          "FrameHeight": 263,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -64,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 178,
+          "FrameHeight": 357,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -86,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_move_run",
+      "DisplayName": "Run",
+      "Outfit": "nun",
+      "Category": "Move",
+      "FileName": "nun_move_run.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": true,
+      "MoveSpeedX": 122.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 97,
+          "FrameHeight": 179,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -49,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 136,
+          "FrameHeight": 251,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 185,
+          "FrameHeight": 340,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -92,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_walk_to_hip",
+      "DisplayName": "Walk to Hip",
+      "Outfit": "nun",
+      "Category": "Move",
+      "FileName": "nun_trans_walk_to_hip.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": true,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 93,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -40,
+          "AnchorOffsetY": 2
+        },
+        "280": {
+          "FrameWidth": 131,
+          "FrameHeight": 264,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -56,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 178,
+          "FrameHeight": 358,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 16,
+          "AnchorOffsetX": -76,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_walk_turn_180",
+      "DisplayName": "Walk Turn 180",
+      "Outfit": "nun",
+      "Category": "Move",
+      "FileName": "nun_trans_walk_turn_180.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": true,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 90,
+          "FrameHeight": 184,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -39,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 126,
+          "FrameHeight": 257,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -54,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 171,
+          "FrameHeight": 349,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -73,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_phone",
+      "DisplayName": "Pull Out Phone",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_trans_stand_to_phone.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 69,
+          "FrameHeight": 186,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -35,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 97,
+          "FrameHeight": 261,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -49,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 131,
+          "FrameHeight": 354,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -66,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_phone_scroll",
+      "DisplayName": "Phone Scroll",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_idle_phone_scroll.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 64,
+          "FrameHeight": 185,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -32,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 90,
+          "FrameHeight": 259,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -45,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 122,
+          "FrameHeight": 351,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -61,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_phone_to_stand",
+      "DisplayName": "Put Phone Away",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_trans_phone_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 69,
+          "FrameHeight": 186,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -32,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 97,
+          "FrameHeight": 261,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -45,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 132,
+          "FrameHeight": 354,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -61,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_squat",
+      "DisplayName": "Stand to Squat",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_stand_to_squat.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 104,
+          "FrameHeight": 190,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -57,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 145,
+          "FrameHeight": 266,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -80,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 197,
+          "FrameHeight": 361,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -108,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_squat_to_stand",
+      "DisplayName": "Squat to Stand",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_squat_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 76,
+          "FrameHeight": 186,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -38,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 107,
+          "FrameHeight": 261,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -53,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 145,
+          "FrameHeight": 354,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -72,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_pose_squat_to_sit",
+      "DisplayName": "Squat to Floor Sit",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_pose_squat_to_sit.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 108,
+          "FrameHeight": 160,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 151,
+          "FrameHeight": 224,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -84,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 205,
+          "FrameHeight": 304,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -114,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_sit_floor_down",
+      "DisplayName": "Sit Floor Down",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_sit_floor_down.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 127,
+          "FrameHeight": 231,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -59,
+          "AnchorOffsetY": 10
+        },
+        "280": {
+          "FrameWidth": 177,
+          "FrameHeight": 324,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -82,
+          "AnchorOffsetY": 14
+        },
+        "380": {
+          "FrameWidth": 241,
+          "FrameHeight": 439,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -111,
+          "AnchorOffsetY": 19
+        }
+      }
+    },
+    {
+      "Id": "nun_sit_floor_idle",
+      "DisplayName": "Sit Floor Idle",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_sit_floor_idle.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 86,
+          "FrameHeight": 121,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 120,
+          "FrameHeight": 169,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 163,
+          "FrameHeight": 229,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -82,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_sit_floor_standup",
+      "DisplayName": "Sit Floor Standup",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_sit_floor_standup.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 88,
+          "FrameHeight": 194,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 123,
+          "FrameHeight": 272,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 167,
+          "FrameHeight": 369,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -82,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_run_to_walk",
+      "DisplayName": "Run to Walk",
+      "Outfit": "nun",
+      "Category": "Move",
+      "FileName": "nun_trans_run_to_walk.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": true,
+      "MoveSpeedX": 82.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 93,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -45,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 131,
+          "FrameHeight": 263,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -64,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 178,
+          "FrameHeight": 357,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -86,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_state_lie_down",
+      "DisplayName": "Lie Down Sleep",
+      "Outfit": "nun",
+      "Category": "State",
+      "FileName": "nun_state_lie_down.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 129,
+          "FrameHeight": 126,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 5,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 5
+        },
+        "280": {
+          "FrameWidth": 181,
+          "FrameHeight": 177,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 7,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 7
+        },
+        "380": {
+          "FrameWidth": 245,
+          "FrameHeight": 240,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 10,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 10
+        }
+      }
+    },
+    {
+      "Id": "nun_state_wake_up",
+      "DisplayName": "Wake Up",
+      "Outfit": "nun",
+      "Category": "State",
+      "FileName": "nun_state_wake_up.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 136,
+          "FrameHeight": 125,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 5,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 5
+        },
+        "280": {
+          "FrameWidth": 191,
+          "FrameHeight": 175,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 8,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 7
+        },
+        "380": {
+          "FrameWidth": 259,
+          "FrameHeight": 237,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 10,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 9
+        }
+      }
+    },
+    {
+      "Id": "nun_sit_ledge_dangle",
+      "DisplayName": "Sit Ledge Dangle",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_sit_ledge_dangle.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "LedgeTop",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 89,
+          "FrameHeight": 184,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 10,
+          "AnchorOffsetX": -44,
+          "AnchorOffsetY": 0
+        },
+        "280": {
+          "FrameWidth": 124,
+          "FrameHeight": 258,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 14,
+          "AnchorOffsetX": -62,
+          "AnchorOffsetY": 0
+        },
+        "380": {
+          "FrameWidth": 168,
+          "FrameHeight": 350,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 19,
+          "AnchorOffsetX": -84,
+          "AnchorOffsetY": 1
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_ledge_to_stand",
+      "DisplayName": "Ledge to Stand",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_ledge_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 91,
+          "FrameHeight": 197,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -46,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 127,
+          "FrameHeight": 276,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -64,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 173,
+          "FrameHeight": 375,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -87,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_freefall_to_squat",
+      "DisplayName": "Freefall to Squat",
+      "Outfit": "nun",
+      "Category": "Physics",
+      "FileName": "nun_trans_freefall_to_squat.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 90,
+          "FrameHeight": 173,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -50,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 126,
+          "FrameHeight": 243,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -70,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 171,
+          "FrameHeight": 329,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -94,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_lift_skirt",
+      "DisplayName": "Lift Skirt Tease",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_stand_to_lift_skirt.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 71,
+          "FrameHeight": 187,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -35,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 99,
+          "FrameHeight": 262,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -49,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 134,
+          "FrameHeight": 355,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -67,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_lift_skirt_to_stand",
+      "DisplayName": "Lift Skirt to Stand",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_lift_skirt_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 73,
+          "FrameHeight": 187,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -37,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 102,
+          "FrameHeight": 262,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -52,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 138,
+          "FrameHeight": 355,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -70,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_look_back",
+      "DisplayName": "Look Back Tease",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_stand_to_look_back.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 111,
+          "FrameHeight": 193,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 5,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 6
+        },
+        "280": {
+          "FrameWidth": 156,
+          "FrameHeight": 271,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 6,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 8
+        },
+        "380": {
+          "FrameWidth": 211,
+          "FrameHeight": 368,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -82,
+          "AnchorOffsetY": 11
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_look_back_to_stand",
+      "DisplayName": "Look Back to Stand",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_look_back_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 69,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -35,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 97,
+          "FrameHeight": 262,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -49,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 131,
+          "FrameHeight": 356,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -66,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_bend_tease",
+      "DisplayName": "Bend Tease",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_stand_to_bend_tease.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 92,
+          "FrameHeight": 201,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -46,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 129,
+          "FrameHeight": 282,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -64,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 175,
+          "FrameHeight": 382,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -87,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_bend_tease_to_stand",
+      "DisplayName": "Bend Tease to Stand",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_bend_tease_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 97,
+          "FrameHeight": 211,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -46,
+          "AnchorOffsetY": 10
+        },
+        "280": {
+          "FrameWidth": 135,
+          "FrameHeight": 296,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -64,
+          "AnchorOffsetY": 14
+        },
+        "380": {
+          "FrameWidth": 184,
+          "FrameHeight": 402,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -87,
+          "AnchorOffsetY": 19
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_adjust_stocking",
+      "DisplayName": "Adjust Stocking",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_stand_to_adjust_stocking.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 85,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -47,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 119,
+          "FrameHeight": 263,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -66,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 162,
+          "FrameHeight": 357,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -90,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_state_sleep",
+      "DisplayName": "Sleep Loop",
+      "Outfit": "nun",
+      "Category": "State",
+      "FileName": "nun_state_sleep.png",
+      "FrameCount": 12,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 11,
+      "Fps": 8.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 10,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 129,
+          "FrameHeight": 126,
+          "FrameCount": 12,
+          "BaselineOffsetFromBottom": 5,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 5
+        },
+        "280": {
+          "FrameWidth": 181,
+          "FrameHeight": 177,
+          "FrameCount": 12,
+          "BaselineOffsetFromBottom": 7,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 7
+        },
+        "380": {
+          "FrameWidth": 245,
+          "FrameHeight": 240,
+          "FrameCount": 12,
+          "BaselineOffsetFromBottom": 10,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 10
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_adjust_stocking_to_stand",
+      "DisplayName": "Adjust Stocking to Stand",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_adjust_stocking_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 86,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -39,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 120,
+          "FrameHeight": 263,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -54,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 162,
+          "FrameHeight": 357,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -73,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_lollipop",
+      "DisplayName": "Lollipop Tease",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_stand_to_lollipop.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 79,
+          "FrameHeight": 206,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -40,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 110,
+          "FrameHeight": 289,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -56,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 150,
+          "FrameHeight": 392,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -76,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_lollipop_to_stand",
+      "DisplayName": "Lollipop to Stand",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_lollipop_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 82,
+          "FrameHeight": 203,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -47,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 115,
+          "FrameHeight": 285,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -66,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 155,
+          "FrameHeight": 386,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -90,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_read_book",
+      "DisplayName": "Read Book",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_trans_stand_to_read_book.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 71,
+          "FrameHeight": 186,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -35,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 100,
+          "FrameHeight": 260,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -49,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 135,
+          "FrameHeight": 352,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -66,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_read_book_to_stand",
+      "DisplayName": "Read Book to Stand",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_trans_read_book_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 69,
+          "FrameHeight": 187,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -35,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 97,
+          "FrameHeight": 262,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -49,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 131,
+          "FrameHeight": 356,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -66,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_emote_blow_kiss",
+      "DisplayName": "Blow Kiss",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_emote_blow_kiss.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 60,
+          "FrameHeight": 187,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -30,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 84,
+          "FrameHeight": 261,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -42,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 113,
+          "FrameHeight": 355,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -57,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_emote_happy_hops",
+      "DisplayName": "Happy Hops",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_emote_happy_hops.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 12.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 103,
+          "FrameHeight": 193,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -59,
+          "AnchorOffsetY": 2
+        },
+        "280": {
+          "FrameWidth": 144,
+          "FrameHeight": 271,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -83,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 196,
+          "FrameHeight": 368,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 16,
+          "AnchorOffsetX": -113,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_emote_hip_turn_tease_360",
+      "DisplayName": "Hip Turn 360",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_emote_hip_turn_tease_360.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 88,
+          "FrameHeight": 186,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -39,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 124,
+          "FrameHeight": 261,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -55,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 168,
+          "FrameHeight": 354,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -74,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_emote_hop_left_right",
+      "DisplayName": "Hop Left / Right",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_emote_hop_left_right.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 136,
+          "FrameHeight": 204,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 191,
+          "FrameHeight": 286,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 259,
+          "FrameHeight": 388,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_crossed_play_rosary",
+      "DisplayName": "Play Rosary",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_idle_crossed_play_rosary.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 62,
+          "FrameHeight": 193,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -31,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 86,
+          "FrameHeight": 270,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -44,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 117,
+          "FrameHeight": 367,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -59,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_fix_veil_hair",
+      "DisplayName": "Fix Veil & Hair",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_idle_fix_veil_hair.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 81,
+          "FrameHeight": 185,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 113,
+          "FrameHeight": 259,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 153,
+          "FrameHeight": 352,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -81,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_hip_adjust_veil",
+      "DisplayName": "Hip Adjust Veil",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_idle_hip_adjust_veil.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 81,
+          "FrameHeight": 184,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 114,
+          "FrameHeight": 258,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 154,
+          "FrameHeight": 350,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -82,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_lean_wall_breathe",
+      "DisplayName": "Lean Wall Breathe",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_idle_lean_wall_breathe.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 91,
+          "FrameHeight": 191,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -44,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 127,
+          "FrameHeight": 267,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -62,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 173,
+          "FrameHeight": 362,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -84,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_smooth_dress_ties",
+      "DisplayName": "Smooth Dress Ties",
+      "Outfit": "nun",
+      "Category": "Idle",
+      "FileName": "nun_idle_smooth_dress_ties.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 60,
+          "FrameHeight": 185,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -29,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 84,
+          "FrameHeight": 259,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -41,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 114,
+          "FrameHeight": 351,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -56,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_react_clap_happy",
+      "DisplayName": "Clap Happy",
+      "Outfit": "nun",
+      "Category": "React",
+      "FileName": "nun_react_clap_happy.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 79,
+          "FrameHeight": 185,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -37,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 111,
+          "FrameHeight": 259,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -52,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 150,
+          "FrameHeight": 352,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -71,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_react_wave_greet",
+      "DisplayName": "Wave Greet",
+      "Outfit": "nun",
+      "Category": "React",
+      "FileName": "nun_react_wave_greet.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 78,
+          "FrameHeight": 186,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -47,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 109,
+          "FrameHeight": 260,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -65,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 147,
+          "FrameHeight": 352,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -89,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_happy_arms",
+      "DisplayName": "Happy Arms Up",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_stand_to_happy_arms.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 136,
+          "FrameHeight": 227,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 191,
+          "FrameHeight": 318,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 259,
+          "FrameHeight": 432,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_happy_arms_to_stand",
+      "DisplayName": "Happy Arms to Stand",
+      "Outfit": "nun",
+      "Category": "Emote",
+      "FileName": "nun_trans_happy_arms_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 108,
+          "FrameHeight": 195,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -56,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 151,
+          "FrameHeight": 274,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -78,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 205,
+          "FrameHeight": 371,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -106,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_lean_wall",
+      "DisplayName": "Side Lean",
+      "Outfit": "nun",
+      "Category": "Pose",
+      "FileName": "nun_trans_stand_to_lean_wall.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 88,
+          "FrameHeight": 190,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -44,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 123,
+          "FrameHeight": 266,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -62,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 167,
+          "FrameHeight": 361,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -84,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_lean_wall_to_stand",
+      "DisplayName": "Lean Wall to Stand",
+      "Outfit": "nun",
+      "Category": "Pose",
+      "FileName": "nun_trans_lean_wall_to_stand.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 114,
+          "FrameHeight": 191,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -52,
+          "AnchorOffsetY": 2
+        },
+        "280": {
+          "FrameWidth": 159,
+          "FrameHeight": 268,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -73,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 216,
+          "FrameHeight": 363,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 16,
+          "AnchorOffsetX": -99,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_sit_to_recline_side",
+      "DisplayName": "Sit to Recline Side",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_sit_to_recline_side.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 124,
+          "FrameHeight": 121,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -63,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 173,
+          "FrameHeight": 169,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -88,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 235,
+          "FrameHeight": 229,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -120,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_recline_side_to_sit",
+      "DisplayName": "Recline Side to Sit",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_recline_side_to_sit.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 123,
+          "FrameHeight": 120,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 10,
+          "AnchorOffsetX": -62,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 172,
+          "FrameHeight": 169,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 14,
+          "AnchorOffsetX": -87,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 233,
+          "FrameHeight": 229,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -118,
+          "AnchorOffsetY": 1
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_squat_to_wide",
+      "DisplayName": "Squat to Wide",
+      "Outfit": "nun",
+      "Category": "Pose",
+      "FileName": "nun_trans_squat_to_wide.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 101,
+          "FrameHeight": 134,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -50,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 142,
+          "FrameHeight": 188,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -70,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 192,
+          "FrameHeight": 255,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 3
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_wide_to_squat",
+      "DisplayName": "Wide to Squat",
+      "Outfit": "nun",
+      "Category": "Pose",
+      "FileName": "nun_trans_wide_to_squat.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 101,
+          "FrameHeight": 131,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -50,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 141,
+          "FrameHeight": 183,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -70,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 191,
+          "FrameHeight": 249,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -96,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "swap_black_to_nun_hop",
+      "DisplayName": "Swap Black to Nun Hop",
+      "Outfit": "shared",
+      "Category": "Pose",
+      "FileName": "swap_black_to_nun_hop.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 105,
+          "FrameHeight": 187,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 146,
+          "FrameHeight": 262,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 199,
+          "FrameHeight": 355,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "swap_black_to_nun_snap",
+      "DisplayName": "Swap Black to Nun Snap",
+      "Outfit": "shared",
+      "Category": "Pose",
+      "FileName": "swap_black_to_nun_snap.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 114,
+          "FrameHeight": 189,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -52,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 159,
+          "FrameHeight": 265,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -72,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 216,
+          "FrameHeight": 359,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -98,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "swap_nun_to_black_hop",
+      "DisplayName": "Swap Nun to Black Hop",
+      "Outfit": "shared",
+      "Category": "Pose",
+      "FileName": "swap_nun_to_black_hop.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 85,
+          "FrameHeight": 190,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 119,
+          "FrameHeight": 266,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 162,
+          "FrameHeight": 361,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -81,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "swap_nun_to_black_snap",
+      "DisplayName": "Swap Nun to Black Snap",
+      "Outfit": "shared",
+      "Category": "Pose",
+      "FileName": "swap_nun_to_black_snap.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 136,
+          "FrameHeight": 209,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 191,
+          "FrameHeight": 292,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 259,
+          "FrameHeight": 396,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "swap_nun_to_red_hop",
+      "DisplayName": "Swap Nun to Red Hop",
+      "Outfit": "shared",
+      "Category": "Pose",
+      "FileName": "swap_nun_to_red_hop.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 91,
+          "FrameHeight": 187,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -47,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 128,
+          "FrameHeight": 261,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -66,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 174,
+          "FrameHeight": 355,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -89,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "swap_nun_to_red_snap",
+      "DisplayName": "Swap Nun to Red Snap",
+      "Outfit": "shared",
+      "Category": "Pose",
+      "FileName": "swap_nun_to_red_snap.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 136,
+          "FrameHeight": 231,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 6,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 5
+        },
+        "280": {
+          "FrameWidth": 191,
+          "FrameHeight": 323,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 8,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 6
+        },
+        "380": {
+          "FrameWidth": 259,
+          "FrameHeight": 438,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 11,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 9
+        }
+      }
+    },
+    {
+      "Id": "swap_red_to_nun_hop",
+      "DisplayName": "Swap Red to Nun Hop",
+      "Outfit": "shared",
+      "Category": "Pose",
+      "FileName": "swap_red_to_nun_hop.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 111,
+          "FrameHeight": 189,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 156,
+          "FrameHeight": 265,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 2
+        },
+        "380": {
+          "FrameWidth": 212,
+          "FrameHeight": 360,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 17,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "swap_red_to_nun_snap",
+      "DisplayName": "Swap Red to Nun Snap",
+      "Outfit": "shared",
+      "Category": "Pose",
+      "FileName": "swap_red_to_nun_snap.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 97,
+          "FrameHeight": 187,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 8,
+          "AnchorOffsetX": -62,
+          "AnchorOffsetY": 2
+        },
+        "280": {
+          "FrameWidth": 136,
+          "FrameHeight": 262,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 12,
+          "AnchorOffsetX": -87,
+          "AnchorOffsetY": 3
+        },
+        "380": {
+          "FrameWidth": 185,
+          "FrameHeight": 355,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 16,
+          "AnchorOffsetX": -118,
+          "AnchorOffsetY": 4
+        }
+      }
+    },
+    {
+      "Id": "nun_physics_freefall",
+      "DisplayName": "Freefall",
+      "Outfit": "nun",
+      "Category": "Physics",
+      "FileName": "nun_physics_freefall.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "Center",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 77,
+          "FrameHeight": 191,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 33,
+          "AnchorOffsetX": -38,
+          "AnchorOffsetY": -23
+        },
+        "280": {
+          "FrameWidth": 107,
+          "FrameHeight": 267,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 47,
+          "AnchorOffsetX": -52,
+          "AnchorOffsetY": -32
+        },
+        "380": {
+          "FrameWidth": 146,
+          "FrameHeight": 363,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 63,
+          "AnchorOffsetX": -71,
+          "AnchorOffsetY": -44
+        }
+      }
+    },
+    {
+      "Id": "nun_physics_held_dangle",
+      "DisplayName": "Held Dangle",
+      "Outfit": "nun",
+      "Category": "Physics",
+      "FileName": "nun_physics_held_dangle.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "Center",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 95,
+          "FrameHeight": 182,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 21,
+          "AnchorOffsetX": -47,
+          "AnchorOffsetY": -11
+        },
+        "280": {
+          "FrameWidth": 133,
+          "FrameHeight": 254,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 30,
+          "AnchorOffsetX": -66,
+          "AnchorOffsetY": -16
+        },
+        "380": {
+          "FrameWidth": 180,
+          "FrameHeight": 345,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 40,
+          "AnchorOffsetX": -90,
+          "AnchorOffsetY": -21
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_stand_to_held",
+      "DisplayName": "Stand to Held",
+      "Outfit": "nun",
+      "Category": "Physics",
+      "FileName": "nun_trans_stand_to_held.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "Center",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 100,
+          "FrameHeight": 200,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 3,
+          "AnchorOffsetX": -49,
+          "AnchorOffsetY": 7
+        },
+        "280": {
+          "FrameWidth": 140,
+          "FrameHeight": 280,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 4,
+          "AnchorOffsetX": -69,
+          "AnchorOffsetY": 10
+        },
+        "380": {
+          "FrameWidth": 189,
+          "FrameHeight": 380,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 5,
+          "AnchorOffsetX": -94,
+          "AnchorOffsetY": 14
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_held_to_freefall",
+      "DisplayName": "Held to Freefall",
+      "Outfit": "nun",
+      "Category": "Physics",
+      "FileName": "nun_trans_held_to_freefall.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "Center",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 97,
+          "FrameHeight": 179,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 24,
+          "AnchorOffsetX": -49,
+          "AnchorOffsetY": -14
+        },
+        "280": {
+          "FrameWidth": 135,
+          "FrameHeight": 251,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 33,
+          "AnchorOffsetX": -69,
+          "AnchorOffsetY": -19
+        },
+        "380": {
+          "FrameWidth": 184,
+          "FrameHeight": 340,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 45,
+          "AnchorOffsetX": -93,
+          "AnchorOffsetY": -26
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_sit_to_pray_kneel",
+      "DisplayName": "Sit to Pray Kneel",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_sit_to_pray_kneel.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 107,
+          "FrameHeight": 169,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 6,
+          "AnchorOffsetX": -58,
+          "AnchorOffsetY": 5
+        },
+        "280": {
+          "FrameWidth": 149,
+          "FrameHeight": 237,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 8,
+          "AnchorOffsetX": -81,
+          "AnchorOffsetY": 6
+        },
+        "380": {
+          "FrameWidth": 202,
+          "FrameHeight": 322,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 11,
+          "AnchorOffsetX": -110,
+          "AnchorOffsetY": 9
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_pray_kneel",
+      "DisplayName": "Pray Kneel",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_idle_pray_kneel.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 76,
+          "FrameHeight": 140,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -38,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 107,
+          "FrameHeight": 196,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -53,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 145,
+          "FrameHeight": 266,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -72,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_pray_kneel_to_sit",
+      "DisplayName": "Pray Kneel to Sit",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_pray_kneel_to_sit.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 106,
+          "FrameHeight": 144,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 6,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 5
+        },
+        "280": {
+          "FrameWidth": 149,
+          "FrameHeight": 201,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 8,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 6
+        },
+        "380": {
+          "FrameWidth": 202,
+          "FrameHeight": 273,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 11,
+          "AnchorOffsetX": -82,
+          "AnchorOffsetY": 9
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_sit_to_lean",
+      "DisplayName": "Sit to Floor Lean",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_sit_to_lean.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 120,
+          "FrameHeight": 236,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -68,
+          "AnchorOffsetY": 10
+        },
+        "280": {
+          "FrameWidth": 168,
+          "FrameHeight": 331,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -95,
+          "AnchorOffsetY": 14
+        },
+        "380": {
+          "FrameWidth": 228,
+          "FrameHeight": 449,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -130,
+          "AnchorOffsetY": 19
+        }
+      }
+    },
+    {
+      "Id": "nun_idle_sit_floor_lean",
+      "DisplayName": "Sit Floor Lean",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_idle_sit_floor_lean.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": true,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 84,
+          "FrameHeight": 121,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 9,
+          "AnchorOffsetX": -41,
+          "AnchorOffsetY": 1
+        },
+        "280": {
+          "FrameWidth": 117,
+          "FrameHeight": 169,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 13,
+          "AnchorOffsetX": -58,
+          "AnchorOffsetY": 1
+        },
+        "380": {
+          "FrameWidth": 159,
+          "FrameHeight": 230,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 18,
+          "AnchorOffsetX": -79,
+          "AnchorOffsetY": 2
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_sit_lean_to_sit",
+      "DisplayName": "Sit Lean to Sit",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_sit_lean_to_sit.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 87,
+          "FrameHeight": 131,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 10
+        },
+        "280": {
+          "FrameWidth": 122,
+          "FrameHeight": 183,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -61,
+          "AnchorOffsetY": 14
+        },
+        "380": {
+          "FrameWidth": 166,
+          "FrameHeight": 248,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -83,
+          "AnchorOffsetY": 19
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_sit_to_cross_legged",
+      "DisplayName": "Sit Cross-Legged",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_sit_to_cross_legged.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 86,
+          "FrameHeight": 132,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 10
+        },
+        "280": {
+          "FrameWidth": 121,
+          "FrameHeight": 185,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 14
+        },
+        "380": {
+          "FrameWidth": 164,
+          "FrameHeight": 251,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 0,
+          "AnchorOffsetX": -82,
+          "AnchorOffsetY": 19
+        }
+      }
+    },
+    {
+      "Id": "nun_trans_cross_legged_to_sit",
+      "DisplayName": "Cross-Legged to Sit",
+      "Outfit": "nun",
+      "Category": "Sit",
+      "FileName": "nun_trans_cross_legged_to_sit.png",
+      "FrameCount": 49,
+      "LoopStartFrame": 0,
+      "LoopEndFrame": 48,
+      "Fps": 16.0,
+      "IsLooping": false,
+      "AllowMirror": false,
+      "MoveSpeedX": 0.0,
+      "Anchor": "BottomCenter",
+      "Weight": 16,
+      "MetricsByHeight": {
+        "200": {
+          "FrameWidth": 86,
+          "FrameHeight": 130,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 1,
+          "AnchorOffsetX": -43,
+          "AnchorOffsetY": 9
+        },
+        "280": {
+          "FrameWidth": 121,
+          "FrameHeight": 181,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 1,
+          "AnchorOffsetX": -60,
+          "AnchorOffsetY": 13
+        },
+        "380": {
+          "FrameWidth": 164,
+          "FrameHeight": 246,
+          "FrameCount": 49,
+          "BaselineOffsetFromBottom": 2,
+          "AnchorOffsetX": -82,
+          "AnchorOffsetY": 18
         }
       }
     }

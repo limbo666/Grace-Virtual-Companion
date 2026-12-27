@@ -14,6 +14,7 @@ public sealed class TrayApplicationContext : ApplicationContext
     private readonly Icon? _appIcon;
     private CompanionController _controller;
     private AboutForm? _aboutForm;
+    private AnimationAuditForm? _auditForm;
 
     public TrayApplicationContext(List<CompanionPackage> companions)
     {
@@ -44,6 +45,11 @@ public sealed class TrayApplicationContext : ApplicationContext
             if (e.Button == MouseButtons.Left)
                 _controller.TriggerAction($"{_controller.CurrentOutfit}_react_wave_greet");
         };
+        _trayIcon.MouseDown += (_, e) =>
+        {
+            if (e.Button == MouseButtons.Right)
+                RebuildMenu(Control.ModifierKeys.HasFlag(Keys.Control));
+        };
 
         WireControllerEvents();
         RebuildMenu();
@@ -53,7 +59,7 @@ public sealed class TrayApplicationContext : ApplicationContext
     {
         _controller.ContextMenuRequested += pt =>
         {
-            RebuildMenu();
+            RebuildMenu(Control.ModifierKeys.HasFlag(Keys.Control));
             _menu.Show(pt);
         };
         _controller.OutfitChanged += outfit =>
@@ -69,6 +75,7 @@ public sealed class TrayApplicationContext : ApplicationContext
         if (pkg.Manifest.Id == _controller.Package.Manifest.Id)
             return;
 
+        _auditForm?.Close();
         int currentHeight = _controller.CurrentHeightPreset;
         string currentOutfit = _controller.CurrentOutfit;
         _controller.Dispose();
@@ -83,7 +90,7 @@ public sealed class TrayApplicationContext : ApplicationContext
         RebuildMenu();
     }
 
-    private void RebuildMenu()
+    private void RebuildMenu(bool includeDevAudit = false)
     {
         _menu.Items.Clear();
 
@@ -120,10 +127,18 @@ public sealed class TrayApplicationContext : ApplicationContext
         }
         _menu.Items.Add(sizeMenu);
 
-        // Outfit switcher
+        // Outfit switcher (automatically shows all outfits present in the active companion pack)
         var outfitMenu = new ToolStripMenuItem("Outfit");
-        foreach (var outfit in new[] { "black", "red" })
+        var availableOutfits = _controller.Package.Manifest.Animations
+            .Select(a => a.Outfit?.ToLowerInvariant())
+            .Where(o => !string.IsNullOrWhiteSpace(o) && o != "shared" && o != "white")
+            .Distinct()
+            .OrderBy(o => o switch { "black" => 0, "red" => 1, "nun" => 2, _ => 3 })
+            .ThenBy(o => o)
+            .ToList();
+        foreach (var outfit in availableOutfits)
         {
+            if (outfit is null) continue;
             var label = char.ToUpperInvariant(outfit[0]) + outfit[1..];
             var item = new ToolStripMenuItem(label)
             {
@@ -171,13 +186,25 @@ public sealed class TrayApplicationContext : ApplicationContext
             ("Angry Stomp", "react_angry_scold"),
             ("Shy Cover Mouth", "idle_shy_cover_mouth"),
             ("Bend Tease", "emote_bend_tease_loop"),
+            ("Bend Tease", "trans_stand_to_bend_tease"),
             ("Bend Wink", "trans_stand_to_bend_wink"),
+            ("Lift Skirt Tease", "trans_stand_to_lift_skirt"),
+            ("Look Back Tease", "trans_stand_to_look_back"),
+            ("Adjust Stocking", "trans_stand_to_adjust_stocking"),
+            ("Lollipop Tease", "trans_stand_to_lollipop"),
+            ("Read Book", "trans_stand_to_read_book"),
+            ("Happy Arms Up", "trans_stand_to_happy_arms"),
+            ("Play Rosary", "idle_crossed_play_rosary"),
+            ("Fix Veil & Hair", "idle_fix_veil_hair"),
+            ("Smooth Dress Ties", "idle_smooth_dress_ties"),
+            ("Hip Adjust Veil", "idle_hip_adjust_veil"),
             ("Side Lean", "trans_stand_to_lean_wall"),
             ("Hang Ledge", "idle_hang_ledge"),
             ("Phone Scroll", "idle_phone_scroll"),
             ("Phone Selfie", "emote_phone_selfie"),
             ("Sit on Floor", "sit_floor_down"),
             ("Sit Floor Lean", "idle_sit_floor_lean"),
+            ("Pray Kneel", "idle_pray_kneel"),
             ("Kneel Pose", "trans_sit_to_kneel"),
             ("All Fours", "trans_kneel_to_all_fours"),
             ("Yoga: Cat-Cow", "yoga_cat_cow"),
@@ -256,11 +283,30 @@ public sealed class TrayApplicationContext : ApplicationContext
         aboutItem.Click += (_, _) => ShowAbout();
         _menu.Items.Add(aboutItem);
 
+        if (includeDevAudit)
+        {
+            var auditItem = new ToolStripMenuItem("Animation Audit Studio (Dev)...");
+            auditItem.Click += (_, _) => ShowAuditStudio();
+            _menu.Items.Add(auditItem);
+        }
+
         _menu.Items.Add(new ToolStripSeparator());
 
         var exitItem = new ToolStripMenuItem("Exit");
         exitItem.Click += (_, _) => ExitThread();
         _menu.Items.Add(exitItem);
+    }
+
+    private void ShowAuditStudio()
+    {
+        if (_auditForm is { IsDisposed: false })
+        {
+            _auditForm.BringToFront();
+            _auditForm.Activate();
+            return;
+        }
+        _auditForm = new AnimationAuditForm(_controller, _appIcon);
+        _auditForm.Show();
     }
 
     private void ShowAbout()

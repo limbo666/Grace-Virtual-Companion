@@ -91,9 +91,9 @@ def remove_white_background(rgb: np.ndarray, remove_holes: bool = True) -> np.nd
     bg = flood_fill_border(candidate)
 
     # Smart enclosed-pocket removal (between fingers, arms/torso, hair curls, or legs):
-    # catches pockets >= 3 px with median >= 218 whose boundary touches dark ink or colored skin/outfit.
+    # Requires median >= 246 so shaded white clothing (nun headband/collar ~239) stays intact.
     if remove_holes:
-        hole_cand = (min_c >= 210) & (chroma <= 22) & (~bg)
+        hole_cand = (min_c >= 238) & (chroma <= 10) & (~bg)
         ys, xs = np.where(hole_cand)
         visited = np.zeros((h, w), dtype=bool)
         for sy, sx in zip(ys.tolist(), xs.tolist()):
@@ -113,25 +113,24 @@ def remove_white_background(rgb: np.ndarray, remove_holes: bool = True) -> np.nd
                             comp.append((ny, nx))
                         elif not hole_cand[ny, nx] and not bg[ny, nx]:
                             border_pts.add((ny, nx))
-            if len(comp) >= 3 and len(border_pts) > 0:
+            if len(comp) >= 6 and len(border_pts) > 0:
                 vals = [int(min_c[py, px]) for py, px in comp]
                 med_val = float(np.median(vals))
                 contrast_hits = sum(
                     1 for py, px in border_pts if min_c[py, px] < 150 or chroma[py, px] > 20
                 )
                 contrast_ratio = contrast_hits / len(border_pts)
-                if med_val >= 218.0 and contrast_ratio >= 0.45:
+                if med_val >= 246.0 and contrast_ratio >= 0.45:
                     for py, px in comp:
                         bg[py, px] = True
 
-    # Remove tiny isolated 1-3px foreground noise specks floating in background
+    # Remove tiny isolated 1-8px foreground noise specks floating in background
     fg_mask = ~bg
     ys_f, xs_f = np.where(fg_mask)
     vis_f = np.zeros((h, w), dtype=bool)
     for sy, sx in zip(ys_f.tolist(), xs_f.tolist()):
         if vis_f[sy, sx]:
             continue
-        # Quick 8-neighbor check: if any neighbor is already visited, skip full BFS when large
         comp = [(sy, sx)]
         vis_f[sy, sx] = True
         q = collections.deque([(sy, sx)])
@@ -142,11 +141,11 @@ def remove_white_background(rgb: np.ndarray, remove_holes: bool = True) -> np.nd
                     vis_f[ny, nx] = True
                     q.append((ny, nx))
                     comp.append((ny, nx))
-                    if len(comp) > 4:
+                    if len(comp) > 9:
                         break
-            if len(comp) > 4:
+            if len(comp) > 9:
                 break
-        if len(comp) <= 3:
+        if len(comp) <= 8:
             for py, px in comp:
                 bg[py, px] = True
 
